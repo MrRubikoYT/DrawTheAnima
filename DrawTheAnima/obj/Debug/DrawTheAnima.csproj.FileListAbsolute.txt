@@ -1,0 +1,10 @@
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\bin\Debug\DrawTheAnima.exe.config
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\bin\Debug\DrawTheAnima.exe
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\bin\Debug\DrawTheAnima.pdb
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.Form1.resources
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.Properties.Resources.resources
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.exe
+C:\Users\Kondr\source\repos\DrawTheAnima\DrawTheAnima\obj\Debug\DrawTheAnima.pdb
